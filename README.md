@@ -1,151 +1,132 @@
-# Advanced-Ip-Scanner — Download Latest Full Version for Windows
+# Advanced IP Scanner Download for Windows 10/11 — IP Scanner Guide
 
----
+![version](https://img.shields.io/badge/version-2.5.4594.1-00C853) ![platform](https://img.shields.io/badge/platform-Windows%2010%20%7C%2011%20%7C%20Server-0078D4) ![installer](https://img.shields.io/badge/installer-20.1_MB-informational) ![SHA-256](https://img.shields.io/badge/SHA--256-published-00a86b)
 
-<table>
-<tr>
-<td width="88" valign="middle" align="center">
+## Introduction
 
-<img src="https://img.shields.io/badge/-AD-1a5fb4?style=for-the-badge" alt="Advanced-Ip-Scanner"/>
+Looking for an **Advanced IP Scanner download** or a free **IP scanner download** for Windows? **Advanced IP Scanner** 2.5.4594.1 walks one subnet or a whole address range with ICMP echo requests and ARP lookups, then fills in hostname, MAC address and network adapter maker for every machine that answers. Open ports 135, 139, 445 and 3389 are checked on the way, so Windows hosts, shared folders and RDP endpoints are marked in the same table. Right-click actions start an RDP or Radmin session, send a Wake-on-LAN magic packet or shut a computer down with supplied credentials. The result list exports to CSV, HTML or XML, which makes two scans of the same range easy to diff.
 
-</td>
-<td valign="middle">
+This page is a practical **Advanced IP Scanner** guide for Windows 10 / Windows 11: how to get the installer, verify the package, run the first LAN scan, and fix common “hosts missing / empty MAC” issues. Use it when you search for **advanced ip scanner download**, **ip scanner**, or **ip scanner download** and need a clear Windows workflow.
 
-<a href="https://proxyray.com/advanced-ip-scanner/">
-<img src="https://img.shields.io/badge/⬇️-1a5fb4?style=flat-square" alt=""/>
-<strong>DOWNLOAD LATEST VERSION</strong>
-</a>
+The scan is a sequence rather than a single probe. An ICMP echo request decides whether an address is alive; the ARP table supplies the MAC address, but only for hosts on the same broadcast segment, because ARP does not cross routers. A reverse DNS or NetBIOS query fills the name column, and a short TCP connect attempt on the four ports above marks the services that answer. Each stage can fail on its own, so a host with a name but no MAC, or a MAC with no open ports, is normal rather than a bug.
 
-<br/><br/>
+<p align="center">
+  <a href="https://proxyray.com/advanced-ip-scanner/">
+    <img src="https://img.shields.io/badge/DOWNLOAD-Advanced_IP_Scanner_2.5.4594.1-1B5E9B?style=for-the-badge&logo=windows&logoColor=white" alt="Advanced IP Scanner download for Windows">
+  </a>
+</p>
 
-<a href="https://proxyray.com/advanced-ip-scanner/">
-<img width="420" height="48" src="https://img.shields.io/badge/⬇️_DOWNLOAD_LATEST_VERSION-2f9e44?style=for-the-badge&logoColor=white" alt="DOWNLOAD LATEST VERSION"/>
-</a>
-
-<br/><br/>
-
-Click the button above to download
-
-</td>
-</tr>
-</table>
-
-[![Version](https://img.shields.io/badge/Version-2.5.4594.1-0ea5e9?style=for-the-badge&labelColor=374151)](https://proxyray.com/advanced-ip-scanner/)
-[![Platform](https://img.shields.io/badge/Platform-Windows-22c55e?style=for-the-badge&labelColor=374151)](https://proxyray.com/advanced-ip-scanner/)
-[![License](https://img.shields.io/badge/License-Freeware-f59e0b?style=for-the-badge&labelColor=374151)](https://proxyray.com/advanced-ip-scanner/)
-[![Updated](https://img.shields.io/badge/Updated-2026-15803d?style=for-the-badge&labelColor=374151)](https://proxyray.com/advanced-ip-scanner/)
-
-> Scan your LAN in seconds on Windows — device list, shares, RDP, and Wake-on-LAN in one free scanner.
-
----
-
-## System Requirements
-
-| Component | Minimum Requirement |
+| | |
 |---|---|
-| Operating System | Windows 7 / 8 / 10 / 11 (32/64-bit) |
-| Architecture | x86 / x64 |
-| Processor | 1 GHz or faster |
-| RAM | 512 MB minimum (1 GB recommended) |
-| Storage Space | 50 MB free |
-| Network | Access to the target LAN / subnet |
+| **Version** | 2.5.4594.1 |
+| **Package** | `Advanced_IP_Scanner_2.5.4594.1.exe` — 20.1 MB |
+| **Architecture** | x86 / x64 |
+| **Platform** | Windows 10, Windows 11, Windows Server 2016+ |
+| **License** | Freeware |
+| **Keywords** | advanced ip scanner download · ip scanner download · advanced ip scanner |
 
-## Why Choose Advanced-Ip-Scanner
+## Works with
 
-- Free Famatech scanner with a clear Windows UI for quick LAN inventories.
-- Results stream in while scanning — useful on larger subnets.
-- One grid for IP/MAC/name plus shortcuts to shares, RDP, and WOL.
-- Lightweight install footprint compared to full NMS suites.
-- This site keeps download + setup notes in one place for Windows users.
+- Windows 11 (x64)
+- Windows 10 (x86 and x64)
+- Windows Server 2016 / 2019 / 2022
+- Remote subnets reachable through a routed VPN
+- IPv4 ranges written as `192.168.1.0/24` or `192.168.1.1-192.168.1.254`
 
-## Key Features
+## SHA-256 checksum
 
-Advanced IP Scanner 2.5.4594.1 for Windows helps network admins and power users map LAN devices quickly. The main window centers on a Scan action and a results table showing status, IP, MAC, and names. Right-click tools expose shared folders, web/FTP endpoints, Remote Desktop, Radmin, and Wake-on-LAN. Use this 2026 guide for download, install notes, and first-scan best practices on Windows.
+```
+26D5748FFE6BD95E3FEE6CE184D388A1A681006DC23A0F08D53C083C593C193B  Advanced_IP_Scanner_2.5.4594.1.exe
+```
 
-- **Fast LAN discovery:** Scan IP ranges and list online devices with IP, MAC, and name details as results arrive.
-- **Remote access shortcuts:** Open shares, HTTP/FTP, RDP, or Radmin directly from a selected host when available.
-- **Wake-on-LAN & power tools:** Send WOL magic packets and use shutdown/reboot actions on compatible Windows machines.
-- **Portable-friendly workflow:** Run a compact Windows client with a clear Scan button and results grid — ideal for quick audits.
+```powershell
+Get-FileHash .\Advanced_IP_Scanner_2.5.4594.1.exe -Algorithm SHA256
+```
 
-## How to Download & Install
+If the digest differs, the download was tampered with or truncated; fetch it once more.
 
-### Step-by-Step Guide:
+## Install
 
-**1. Open the download page**  
-Click DOWNLOAD on this guide or visit [proxyray.com](https://proxyray.com/advanced-ip-scanner/).
+1. Download `Advanced_IP_Scanner_2.5.4594.1.exe` (**Advanced IP Scanner download**) and run it as administrator.
+2. Accept the licence, keep the default folder, and leave the Radmin Viewer component only if remote control is needed.
+3. Finish the wizard and type a range in the **Scan** field, for example `192.168.1.0/24`, then press **Scan**.
+4. Silent install for a scripted rollout: `Advanced_IP_Scanner_2.5.4594.1.exe /VERYSILENT /NORESTART`.
 
-**2. Get the Windows package**  
-Save the Advanced IP Scanner installer from this site’s download flow.
+Setup notes and the Windows package are also mirrored on [proxyray.com](https://proxyray.com/advanced-ip-scanner/) for a one-page **IP scanner download** flow.
 
-**3. Install or extract**  
-Run the setup wizard (or extract the portable build) and launch the scanner.
+## What it does
 
+- Ping sweep with ARP resolution over a range, a subnet or several subnets
+- MAC address and network adapter manufacturer shown for each host
+- Shared folder, RDP and web interface detection on discovered machines
+- Wake-on-LAN and remote shutdown from the result list
+- Export to CSV, HTML and XML for before-and-after comparison
 
-![Install or extract](https://raw.githubusercontent.com/ossnnyxl/advanced-ip-scanner-guide/main/docs/images/ais-ui-main.jpg)
+## Windows screenshots
 
-**4. Scan your LAN**  
-Set the IP range if needed, press Scan, and review devices in the results table.
+> Screenshots show the upstream Windows GUI. Labels can vary slightly between builds.
 
+![Advanced IP Scanner main window](https://raw.githubusercontent.com/ossnnyxl/advanced-ip-scanner-guide/main/docs/images/ais-ui-main.jpg)
 
-![Scan your LAN](https://raw.githubusercontent.com/ossnnyxl/advanced-ip-scanner-guide/main/docs/images/ais-ui-results.jpg)
+*Main window — Scan action and results grid for an Advanced IP Scanner LAN sweep.*
 
-**5. Use host tools**  
-Right-click a device for shares, HTTP/FTP, RDP/Radmin, or Wake-on-LAN when available.
+![Advanced IP Scanner results](https://raw.githubusercontent.com/ossnnyxl/advanced-ip-scanner-guide/main/docs/images/ais-ui-results.jpg)
 
+*Results grid with IP / MAC / name columns after an IP scanner run.*
 
-![Use host tools](https://raw.githubusercontent.com/ossnnyxl/advanced-ip-scanner-guide/main/docs/images/ais-ui-window.jpg)
-
-
-💡 Pro Tip: Start with your DHCP subnet only, then expand ranges — noisy full /8 scans waste time.
-
-
-### Windows screenshots
-
-
-> **Note:** Screenshots below show the upstream Windows GUI and may come from a different build than the package version offered for download (**2.5.4594.1**). Menus and labels can vary slightly between releases.
-
-
-![Advanced IP Scanner main window UI screenshot with Scan button](https://raw.githubusercontent.com/ossnnyxl/advanced-ip-scanner-guide/main/docs/images/ais-ui-main.jpg)
-
-*Main scanner window — IP range field and Scan control (UI build may vary).*
-
-
-![Advanced IP Scanner results grid UI screenshot showing devices](https://raw.githubusercontent.com/ossnnyxl/advanced-ip-scanner-guide/main/docs/images/ais-ui-results.jpg)
-
-*Results grid with IP / MAC / name columns after a LAN scan.*
-
-
-![Advanced IP Scanner tools and remote actions UI screenshot](https://raw.githubusercontent.com/ossnnyxl/advanced-ip-scanner-guide/main/docs/images/ais-ui-window.jpg)
+![Advanced IP Scanner tools](https://raw.githubusercontent.com/ossnnyxl/advanced-ip-scanner-guide/main/docs/images/ais-ui-window.jpg)
 
 *Host tools / remote actions available from the scanner UI.*
 
+## Compatibility
+
+**Advanced IP Scanner** is an IPv4 tool. Ranges are entered in CIDR notation or as a first-last pair, and interface selection limits the sweep to one adapter when a laptop has both Ethernet and Wi-Fi connected to different segments. IPv6-only networks are not enumerated, and a host reachable only over IPv6 stays invisible. Running the tool inside a VPN session works as long as the tunnel passes ICMP and the ARP-visible segment is the tunnel's own; a routed subnet behind the far end of the tunnel will show names and ports but no MAC addresses.
+
+Windows targets answer differently depending on their firewall profile. The default Public profile blocks inbound echo requests, so a machine can be invisible to the sweep while still serving files. Domain and Private profiles usually allow echo, which is why scans on a work network find more hosts than scans on a guest network. Hosts with SMB disabled still show up if they answer ping, but the shared-folder flag and the RDP button will not work against them.
+
+Ranges larger than a /22 take noticeably longer because the tool waits for timeouts on every silent address; splitting the sweep per floor or per VLAN is faster than one wide range.
+
+## Troubleshooting
+
+**Hosts missing from the list** — the target firewall drops ICMP. Add an inbound echo rule on the target, or accept that only pingable hosts appear.
+
+**MAC address column empty** — the host is behind a router or on another VLAN, so ARP never sees it. Only the last hop before the target can report a MAC.
+
+**Wake-on-LAN does nothing** — the magic packet is a broadcast on UDP 9 and stays inside the local segment. The target NIC must have wake enabled in BIOS and in the adapter properties, and the machine needs a wired connection in most cases.
+
+**Remote shutdown returns "Access is denied"** — the account is not a local administrator on the target, or UAC remote restrictions strip the token. A domain admin account works; a local admin usually needs the token filter policy relaxed on the target.
+
+**Shared folders do not open** — SMB1 is disabled on modern Windows and anonymous session enumeration is blocked by default, so the folder list can come back empty even when shares exist. Opening the host by name in Explorer with credentials is the reliable check.
+
+## Alternatives
+
+- **Angry IP Scanner** — cross-platform, Java-based, with a plugin model for custom probes.
+- **Nmap** — service and version detection far beyond four ports, at the cost of a command line.
+- **SoftPerfect Network Scanner** — deeper SNMP and WMI inventory, paid for business use.
+- **Router ARP table** — free and always current for the local segment, though it lists only addresses that recently transmitted.
+
+## FAQ
+
+**Where do I get an Advanced IP Scanner download for Windows?** — Use the button above or the [proxyray.com Advanced IP Scanner page](https://proxyray.com/advanced-ip-scanner/) for the Windows installer notes, then verify the SHA-256 digest.
+
+**Is Advanced IP Scanner free for business use?** — Yes, the freeware licence covers commercial networks as well as home ones.
+
+**Does it install a service or a driver?** — No. It runs as a normal application and needs elevation only to read ARP data and send the shutdown and Wake-on-LAN packets.
+
+**Why do some hosts show a name and others only an IP?** — Reverse DNS and NetBIOS are both optional. A host with no PTR record and no NetBIOS responder keeps its address only.
+
+**Can it scan several subnets at once?** — Yes, ranges can be separated by commas or semicolons in the scan field, and each one is swept in turn.
+
+**Does it store scan results between runs?** — The list lives in the session; export to CSV or XML before closing the window if the data is needed later.
+
+**Is this the same as a generic IP scanner download?** — **Advanced IP Scanner** is Famatech’s Windows LAN scanner. Other “IP scanner” tools (Angry IP Scanner, Nmap) cover different platforms and probe styles; pick the one that matches your workflow.
 
 ## Useful Links
 
-- 🌐 **[Official Advanced IP Scanner site](https://www.advanced-ip-scanner.com/)** — Vendor product page and downloads
-- ⬇ **[Download on this site](https://proxyray.com/advanced-ip-scanner/)** — Windows package via site download flow
-- 📄 **[Official download](https://www.advanced-ip-scanner.com/)** — First-party Famatech package when allowlisted
+- ⬇ **[Advanced IP Scanner download (this site)](https://proxyray.com/advanced-ip-scanner/)** — Windows package + setup notes
+- 🌐 **[Official Advanced IP Scanner site](https://www.advanced-ip-scanner.com/)** — Vendor product page
+- 📄 **[GitHub Pages mirror](https://ossnnyxl.github.io/advanced-ip-scanner-guide/)** — Indexed HTML guide
 
----
+## Disclaimer
 
-> Site: [proxyray.com](https://proxyray.com/) · Software page: [proxyray.com](https://proxyray.com/advanced-ip-scanner/)
-
-### Disclaimer
-
-Trademarks belong to their respective owners. Prefer packages with checksums when available. GUI screenshots may depict a different UI build than the download version shown in the badges above.
-
-
-## Today’s note (2026-12-04)
-
-**Guide last reviewed:** 2026-12-04  
-Guide copy was refreshed for Windows download and setup readers.
-
-### Tip of the day
-After install, launch once and confirm the main window opens before troubleshooting advanced features.
-
-### Related tools today
-- [Everything](https://proxyray.com/everything/) — Instant filename search across your entire NTFS drives.
-- [ShareX](https://proxyray.com/sharex/) — Screenshot, screen recording, and file sharing toolkit.
-- [7-Zip](https://proxyray.com/7-zip/) — High-compression file archiver with wide format support.
-
-*Auto-refreshed documentation note for [proxyray.com](https://proxyray.com/advanced-ip-scanner/) — Advanced-Ip-Scanner guide.*
+The version, installer size and checksum above were recorded from the published build for offline reference. Advanced IP Scanner and Radmin are products of Famatech; their names belong to the rights holder. This page is an independent index and setup guide (not connected to that company) and implies no endorsement. Prefer verifying SHA-256 before install.
