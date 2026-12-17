@@ -1,4 +1,4 @@
-# Advanced IP Scanner 2.5.4594.1-00C853 Download for Windows 10/11
+# Advanced IP Scanner 2.5.4594.1 Download for Windows 10/11
 
 ![version](https://img.shields.io/badge/version-2.5.4594.1-00C853) ![platform](https://img.shields.io/badge/platform-Windows%2010%20%7C%2011%20%7C%20Server-0078D4) ![installer](https://img.shields.io/badge/installer-20.1_MB-informational) ![SHA-256](https://img.shields.io/badge/SHA--256-published-00a86b)
 
