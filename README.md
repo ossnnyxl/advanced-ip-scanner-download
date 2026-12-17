@@ -130,3 +130,4 @@ Ranges larger than a /22 take noticeably longer because the tool waits for timeo
 ## Disclaimer
 
 The version, installer size and checksum above were recorded from the published build for offline reference. Advanced IP Scanner and Radmin are products of Famatech; their names belong to the rights holder. This page is an independent index and setup guide (not connected to that company) and implies no endorsement. Prefer verifying SHA-256 before install.
+
