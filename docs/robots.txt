@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://ossnnyxl.github.io/advanced-ip-scanner-guide/sitemap.xml
+Sitemap: https://ossnnyxl.github.io/advanced-ip-scanner-download/sitemap.xml
