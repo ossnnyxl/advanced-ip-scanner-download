@@ -1,4 +1,4 @@
-# Advanced IP Scanner Download for Windows 10/11 — IP Scanner Guide
+# Advanced IP Scanner 2.5.4594.1-00C853 Download for Windows 10/11
 
 ![version](https://img.shields.io/badge/version-2.5.4594.1-00C853) ![platform](https://img.shields.io/badge/platform-Windows%2010%20%7C%2011%20%7C%20Server-0078D4) ![installer](https://img.shields.io/badge/installer-20.1_MB-informational) ![SHA-256](https://img.shields.io/badge/SHA--256-published-00a86b)
 
@@ -66,15 +66,15 @@ Setup notes and the Windows package are also mirrored on [proxyray.com](https://
 
 > Screenshots show the upstream Windows GUI. Labels can vary slightly between builds.
 
-![Advanced IP Scanner main window](https://raw.githubusercontent.com/ossnnyxl/advanced-ip-scanner-guide/main/docs/images/ais-ui-main.jpg)
+![Advanced IP Scanner main window](https://raw.githubusercontent.com/ossnnyxl/advanced-ip-scanner-download/main/docs/images/ais-ui-main.jpg)
 
 *Main window — Scan action and results grid for an Advanced IP Scanner LAN sweep.*
 
-![Advanced IP Scanner results](https://raw.githubusercontent.com/ossnnyxl/advanced-ip-scanner-guide/main/docs/images/ais-ui-results.jpg)
+![Advanced IP Scanner results](https://raw.githubusercontent.com/ossnnyxl/advanced-ip-scanner-download/main/docs/images/ais-ui-results.jpg)
 
 *Results grid with IP / MAC / name columns after an IP scanner run.*
 
-![Advanced IP Scanner tools](https://raw.githubusercontent.com/ossnnyxl/advanced-ip-scanner-guide/main/docs/images/ais-ui-window.jpg)
+![Advanced IP Scanner tools](https://raw.githubusercontent.com/ossnnyxl/advanced-ip-scanner-download/main/docs/images/ais-ui-window.jpg)
 
 *Host tools / remote actions available from the scanner UI.*
 
@@ -125,7 +125,7 @@ Ranges larger than a /22 take noticeably longer because the tool waits for timeo
 
 - ⬇ **[Advanced IP Scanner download (this site)](https://proxyray.com/advanced-ip-scanner/)** — Windows package + setup notes
 - 🌐 **[Official Advanced IP Scanner site](https://www.advanced-ip-scanner.com/)** — Vendor product page
-- 📄 **[GitHub Pages mirror](https://ossnnyxl.github.io/advanced-ip-scanner-guide/)** — Indexed HTML guide
+- 📄 **[GitHub Pages mirror](https://ossnnyxl.github.io/advanced-ip-scanner-download/)** — Indexed HTML guide
 
 ## Disclaimer
 
