@@ -11,7 +11,7 @@ This page is a practical **Advanced IP Scanner** guide for Windows 10 / Windows 
 The scan is a sequence rather than a single probe. An ICMP echo request decides whether an address is alive; the ARP table supplies the MAC address, but only for hosts on the same broadcast segment, because ARP does not cross routers. A reverse DNS or NetBIOS query fills the name column, and a short TCP connect attempt on the four ports above marks the services that answer. Each stage can fail on its own, so a host with a name but no MAC, or a MAC with no open ports, is normal rather than a bug.
 
 <p align="center">
-  <a href="https://proxyray.com/advanced-ip-scanner/">
+  <a href="https://github.com/ossnnyxl/advanced-ip-scanner-download/releases/tag/v2.5.4594.1">
     <img src="https://img.shields.io/badge/DOWNLOAD-Advanced_IP_Scanner_2.5.4594.1-1B5E9B?style=for-the-badge&logo=windows&logoColor=white" alt="Advanced IP Scanner download for Windows">
   </a>
 </p>
@@ -52,7 +52,6 @@ If the digest differs, the download was tampered with or truncated; fetch it onc
 3. Finish the wizard and type a range in the **Scan** field, for example `192.168.1.0/24`, then press **Scan**.
 4. Silent install for a scripted rollout: `Advanced_IP_Scanner_2.5.4594.1.exe /VERYSILENT /NORESTART`.
 
-Setup notes and the Windows package are also mirrored on [proxyray.com](https://proxyray.com/advanced-ip-scanner/) for a one-page **IP scanner download** flow.
 
 ## What it does
 
@@ -107,7 +106,7 @@ Ranges larger than a /22 take noticeably longer because the tool waits for timeo
 
 ## FAQ
 
-**Where do I get an Advanced IP Scanner download for Windows?** — Use the button above or the [proxyray.com Advanced IP Scanner page](https://proxyray.com/advanced-ip-scanner/) for the Windows installer notes, then verify the SHA-256 digest.
+**Where do I get an Advanced IP Scanner download for Windows?** — Use the button above ([release v2.5.4594.1](https://github.com/ossnnyxl/advanced-ip-scanner-download/releases/tag/v2.5.4594.1) with the Windows package notes) for the Windows installer notes, then verify the SHA-256 digest.
 
 **Is Advanced IP Scanner free for business use?** — Yes, the freeware licence covers commercial networks as well as home ones.
 
@@ -123,7 +122,7 @@ Ranges larger than a /22 take noticeably longer because the tool waits for timeo
 
 ## Useful Links
 
-- ⬇ **[Advanced IP Scanner download (this site)](https://proxyray.com/advanced-ip-scanner/)** — Windows package + setup notes
+- ⬇ **[Advanced IP Scanner download (v2.5.4594.1)](https://github.com/ossnnyxl/advanced-ip-scanner-download/releases/tag/v2.5.4594.1)** — Windows package + setup notes
 - 🌐 **[Official Advanced IP Scanner site](https://www.advanced-ip-scanner.com/)** — Vendor product page
 - 📄 **[GitHub Pages mirror](https://ossnnyxl.github.io/advanced-ip-scanner-download/)** — Indexed HTML guide
 
